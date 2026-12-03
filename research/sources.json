@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "BAARA-GINtoAGAVE-｜銀座 バー",
+    "weeklyHours": {
+      "日曜日の営業時間": "00:00-02:00",
+      "月曜日の営業時間": "18:00-24:00",
+      "火曜日の営業時間": "00:00-02:00, 18:00-24:00",
+      "水曜日の営業時間": "00:00-02:00, 18:00-24:00",
+      "木曜日の営業時間": "00:00-02:00, 18:00-24:00",
+      "金曜日の営業時間": "00:00-02:00, 18:00-24:00",
+      "土曜日の営業時間": "00:00-02:00, 18:00-24:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=16543372555919738595"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=16543372555919738595",
+    "https://tabelog.com/tokyo/A1301/A130101/13325417/",
+    "https://tabelog.com/tokyo/A1301/A130101/13325417/dtlmenu/",
+    "https://www.instagram.com/gintoagave_baara/"
+  ],
+  "photoSource": {
+    "folder": "1KFwuehFUdwSK96Sc9lxVSA56q1vV-pFh",
+    "hero": {
+      "driveId": "15a0IdopzmwJFKSZjsy_rTPyH1cICvTdo",
+      "title": "LINE_ALBUM_ジントアガベ フードメニューの更新もあるとの事_260723_7.jpg",
+      "width": 1400,
+      "height": 788
+    },
+    "detail": {
+      "driveId": "1TL51JY7Fpu3kdj9dAVqoLZcUa7WeM4Vp",
+      "title": "LINE_ALBUM_ジントアガベ フードメニューの更新もあるとの事_260723_8.jpg",
+      "width": 1400,
+      "height": 788
+    }
+  },
+  "omissions": [
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
